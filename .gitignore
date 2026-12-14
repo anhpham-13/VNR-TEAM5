@@ -1,0 +1,10 @@
+﻿# Chỉ đưa bộ trình chiếu và tài liệu hướng dẫn lên GitHub.
+# Tài liệu nguồn, ảnh kiểm tra, tệp sinh tự động và tệp tạm vẫn giữ trên máy.
+/*
+!/README.md
+!/.gitignore
+!/Slide - Nhom 5 - Dai hoi X va XI.html
+!/Script - Nhom 5 - Dai hoi X va XI.html
+!/img/
+/img/*
+!/img/image copy.png
